@@ -1,0 +1,31 @@
+:root {
+    --primary-color: #789461;
+    --primary-light: #8fa573;
+    --primary-dark: #5a6e47;
+}
+
+body {
+    background: var(--primary-color);
+}
+
+.header {
+    background-color: var(--primary-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.card {
+    border-color: var(--primary-color);
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
